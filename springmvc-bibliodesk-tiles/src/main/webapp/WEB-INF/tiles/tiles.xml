@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE tiles-definitions PUBLIC "-//Apache Software Foundation//DTD Tiles Configuration 3.0//EN" "http://tiles.apache.org/dtds/tiles-config_3_0.dtd">
+<tiles-definitions>
+ <definition name="base" template="/WEB-INF/jsp/layout/main.jsp"><put-attribute name="title" value="BiblioDesk"/><put-attribute name="body" value=""/></definition>
+ <definition name="dashboard" extends="base"><put-attribute name="title" value="BiblioDesk · Dashboard"/><put-attribute name="body" value="/WEB-INF/jsp/dashboard.jsp"/></definition>
+ <definition name="books.list" extends="base"><put-attribute name="title" value="BiblioDesk · Livres"/><put-attribute name="body" value="/WEB-INF/jsp/books/list.jsp"/></definition>
+ <definition name="books.form" extends="base"><put-attribute name="title" value="BiblioDesk · Livre"/><put-attribute name="body" value="/WEB-INF/jsp/books/form.jsp"/></definition>
+ <definition name="loans.list" extends="base"><put-attribute name="title" value="BiblioDesk · Emprunts"/><put-attribute name="body" value="/WEB-INF/jsp/loans/list.jsp"/></definition>
+ <definition name="loans.form" extends="base"><put-attribute name="title" value="BiblioDesk · Emprunt"/><put-attribute name="body" value="/WEB-INF/jsp/loans/form.jsp"/></definition>
+</tiles-definitions>
